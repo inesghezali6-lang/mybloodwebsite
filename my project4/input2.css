@@ -1,0 +1,121 @@
+body{
+    font-family: "Montserrat", sans-serif;
+    background: linear-gradient(to bottom, #ca2339, #e53935);
+}
+/* form container */
+.form-container {
+    width: 750px;
+    margin: 24px auto;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.356);
+}
+/* form--header */
+.form--header {
+    background: #cc2348;
+    color: #000;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+ul{
+    list-style-type: none;
+    color: black;
+}
+li{
+   font-size: 20px;
+   transition: all 0,3s ease;
+}
+li:hover{
+   transform: scale(1,0,5);
+   font-size: 25px;
+}
+.banner{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    flex: 1;
+}
+.vic{
+   padding: 10px;
+}
+.section{
+    display: flex;
+    gap: 25px;
+}
+/* input */
+.inp{
+    height: 50px;
+    width: 300PX;
+    outline: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.267);
+}
+.inpy{
+    height: 70px;
+    width: 100%;
+    outline: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.267);
+}
+h1{
+    font-size: 33px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+/* about you */
+.about-you{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: block;
+    margin: 10px;
+    padding: 10px;
+}
+.lb{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 5px;
+    margin: 10px;
+}
+/* information-blood */
+.information-blood{
+    display: block;
+    margin: 20px;
+    padding: 0;
+    border-radius: 25px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+/* button */
+#button-inp{
+    font-size: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.445);
+    height: 40px;
+    width: 160px;
+    background: rgb(202, 26, 35);
+    border-radius: 20px;
+    margin-bottom: 3px;
+    border: none;
+    transition: all 0,3s ease-in;
+}
+#button-inp:hover{
+    transform: scale(1,0,5);
+    height: 50px;
+    width: 200px;
+    font-size: 19px;
+    box-shadow: 0 6px 13px rgba(0, 0, 0, 0.541);
+}
+.button-if{
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 5px;
+    margin: 4px;
+}

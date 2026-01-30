@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="width=device-width, initial-scale=1.0">
+    <title>blood request form</title>
+    <link rel="stylesheet" href="input2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+   <body>
+  <div class="form-container"> 
+    <div class="form--header">
+      <!--ul liste-->
+        <ul>
+            <li>Blood Donation Form</li>
+        </ul>
+        </div>
+    <form class="vic" id="vi">
+      <!--form 1-->
+      <div class="about-you">
+        <h1>Information about you</h1>
+        <!--information-->
+        <div class="section">
+       
+        <div class="banner">
+          <!--name-->
+        <label for="in">Enter your name</label>
+        <input type="text" name="enter your name" placeholder="enter your name" id="in" class="inp" >
+        </div>
+        <div class="banner">
+          <!-- lastname -->
+        <label for="in">Enter your lastname</label>
+        <input type="text" name="enter your lastname" placeholder="enter your lastname" id="in" class="inp">
+        </div>
+        
+          </div>
+          <div class="section">
+        <div class="banner">
+            <!-- age -->
+           <label for="in">Your age</label>
+           <input type="number" placeholder="1" min="1" name="your age" id="in" class="inp">
+          </div>
+        
+        
+          <div class="banner">
+            <!-- phonenumber -->
+          <label for="in">Phonenumber</label>
+          <input type="tel" placeholder="phonenumber" name="phonenumber" pattern="0[5-7-6] [0-9] {8}" maxlength="10" id="in" class="inp">
+          </div>
+
+          </div>
+          
+          <div class="banner">
+            <!-- adress -->
+           <label for="in">Adress</label>
+           <input type="text" placeholder="adress" name="adress" id="in" class="inpy">
+          </div>
+          <div class="section">
+          <div class="banner">
+            <!-- birthday -->
+            <label for="in">Your birthday</label>
+            <input type="date" required name="your birthday" id="in" class="inp" max="2026-12-31" min="1900-01-01">
+          </div>
+          <div class="banner">
+            <!-- your email! -->
+           <label for="in">Your email</label>
+           <input type="email" placeholder="your email" id="in" class="inp" name="your email">
+          </div>
+        </div>
+        </div>
+    </form>
+    <form class="information-blood" id="cv">
+      <!-- header -->
+      <h1>Questions before taking a donor</h1>
+      <div class="blood-type">
+        <div class="banner2">
+          <!-- blood group -->
+         <label for="in" class="lb">Blood group</label>
+         <div class="yesandno">
+         <input type="radio" name="blood group" id="in" value="A+" class="blood">A+
+         <input type="radio" name="blood group" id="in" value="A-" class="blood">A-
+        <input type="radio" name="blood group" id="in" value="B+" class="blood">B+
+        <input type="radio" name="blood group" id="in" value="B-" class="blood">B-
+        <input type="radio" name="blood group" id="in" value="AB+" class="blood">AB+
+        <input type="radio" name="blood group" id="in" value="AB-" class="blood">AB-
+        <input type="radio" name="blood group" id="in" value="O+" class="blood">O+
+        <input type="radio" name="blood group" id="in" value="O-" class="blood">O-
+        </div>
+        </div>
+        </div>
+        <div class="banner2">
+          <label for="in" class="lb"></label>
+        <div class="yesandno">
+          
+        </div>
+        </div>
+    </form>
+    <!-- click here -->
+    <div class="button-if">
+        <a href="index.html"><button id="button-inp">Send the information</button></a>
+        </div>
+      </div>
+</body>
+</html>

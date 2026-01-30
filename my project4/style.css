@@ -1,0 +1,128 @@
+body{
+    background: #c22b3c;
+    font-family:  "Montserrat", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* button */
+.button{
+    font-size: 15px;
+    border-radius: 30px;
+    margin:5px;
+    width: 150px;
+    height: 50px;
+    box-shadow: 0 10px 4px rgba(0, 0, 0, 0.288);
+    transition: all 0,4s ease;
+    cursor: pointer;
+    background-image: url(Your\ Blood\ Type\ is\ a\ Lot\ More\ Complicated\ Than\ You\ Think.jpg);
+    animation-direction: alternate;
+    animation: moveBg 3s linear infinite;
+    background-size: 200%;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    cursor: pointer;
+}
+@keyframes moveBg{
+    from{
+       background-position: 0% 50%;
+    }
+    to{
+        background-position: 50% 0%;
+    }
+}
+.button:hover{
+    transform: scale(1,0,5);
+    font-size:  15px;
+    width: 170px;
+    height: 60px;
+    @keyframes moveBg{
+    from{
+       background-position: 0% 50%;
+    }
+    to{
+        background-position: 50% 100%;
+    }
+}
+}
+/* Page Card */
+.page{
+    margin: 10px ;
+    border-radius: 20px;
+    padding: 15px;
+    border: 0 solid black;
+    height: 500px;
+    width: 1200px;
+    position: fixed;
+    top: 40px;
+    background: white;
+    box-shadow: 0 10px 4px rgba(0, 0, 0, 0.288);
+    transition: all 0,4s ease;
+}
+.page:hover{
+    transform: scale(1,0,5);
+    box-shadow: 3 13px 8px rgba(0, 0, 0, 0.466);
+    position: fixed;
+}
+/* h1 */
+.box h1{
+   font-size: 60px;
+   font-weight: bold;
+   color: #9c1a29;
+}
+.red {
+  color: #c62828;
+  font-weight: 800;
+}
+
+.gray {
+  color: #555;
+  font-weight: 700;
+}
+/* menu */
+.menu{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 30px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+.menu-item{
+    font-size:  15px;
+    transition: all 0,3s ease;
+    padding: 50px;
+    cursor: pointer;
+}
+.menu-item:hover{
+    transform: scale(1,0,5);
+    background: rgb(206, 65, 65);
+    border-radius: 15px;
+    padding: 5px;
+}
+.button-box{
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 0px;
+    margin-bottom: 3px;
+}
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.h1-box{
+    width: 50%;
+}
+.h1-box p{
+    font-size: 15px;
+}
+
